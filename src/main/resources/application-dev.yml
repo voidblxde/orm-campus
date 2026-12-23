@@ -1,0 +1,5 @@
+campus:
+  demo: ${DEMO_DATA:true}
+spring:
+  jpa:
+    show-sql: ${SHOW_SQL:false}

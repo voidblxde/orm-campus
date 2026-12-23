@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ORM Campus</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="campus.css">
+    <script type="module" src="campus.js"></script>
+</head>
+<body>
+    <header>
+        <div class="wrap top">
+            <a class="brand" href="#catalog"><span class="mark" aria-hidden="true"></span>ORM Campus</a>
+            <nav aria-label="Учебный кабинет">
+                <a href="#catalog">Каталог</a>
+                <a href="#schedule">Расписание</a>
+                <a href="#results">Результаты</a>
+            </nav>
+            <label class="profile">
+                <span id="avatar" aria-hidden="true"></span>
+                <select id="student" aria-label="Сменить студента" disabled></select>
+            </label>
+        </div>
+    </header>
+    <main class="wrap" id="page">
+        <noscript>Включите JavaScript, чтобы открыть учебный кабинет.</noscript>
+    </main>
+    <footer class="wrap">Деморежим без авторизации. Используйте только учебные данные.
+        <a href="/swagger-ui/index.html">Документация API</a>
+    </footer>
+    <div id="notice" role="status"></div>
+</body>
+</html>

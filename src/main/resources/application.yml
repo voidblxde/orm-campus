@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: orm-campus
+  profiles:
+    default: dev
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+    properties:
+      hibernate.default_batch_fetch_size: 32
+      hibernate.hbm2ddl.halt_on_error: true
+  jackson:
+    deserialization:
+      accept-float-as-int: false
+      fail-on-numbers-for-enums: true
+server:
+  port: ${PORT:8080}
